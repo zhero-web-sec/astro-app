@@ -1,0 +1,11 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+export const prerender = false;
+
+const userAgent = Astro.request.headers.get('user-agent') ?? 'Inconnu';
+---
+<Layout>
+	<p>user-agent  :</p>
+	<pre>{userAgent}</pre>
+</Layout>

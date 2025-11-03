@@ -5,10 +5,14 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
+    "start": "astro start",
     "preview": "astro preview",
     "astro": "astro"
   },
-  "dependencies": {
+  "devDependencies": {
     "astro": "^5.15.3"
+  },
+  "dependencies": {
+    "@astrojs/node": "^9.5.0"
   }
 }
